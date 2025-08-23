@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Skilix</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa;
+        }
+        .container {
+            max-width: 1200px;
+        }
+        .nav-link.active {
+            color: #4f46e5;
+            border-bottom: 2px solid #4f46e5;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header & Navigation (reused from index.html) -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4 flex items-center justify-between flex-wrap">
+            <div class="flex items-center flex-shrink-0 text-gray-900 mr-6">
+                <span class="font-bold text-2xl tracking-tight">Skil<span class="text-indigo-600">ix</span></span>
+            </div>
+            <div class="block lg:hidden">
+                <button id="nav-toggle" class="flex items-center px-3 py-2 border rounded text-gray-500 border-gray-400 hover:text-gray-900 hover:border-gray-900">
+                    <svg class="fill-current h-3 w-3" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><title>Menu</title><path d="M0 3h20v2H0V3zm0 6h20v2H0V9zm0 6h20v2H0v-2z"/></svg>
+                </button>
+            </div>
+            <div id="nav-content" class="w-full hidden lg:flex lg:items-center lg:w-auto">
+                <div class="text-lg lg:flex-grow">
+                    <a href="index.html" class="nav-link block mt-4 lg:inline-block lg:mt-0 text-gray-600 hover:text-gray-900 mr-4">
+                        Home
+                    </a>
+                    <a href="index.html#internships" class="nav-link block mt-4 lg:inline-block lg:mt-0 text-gray-600 hover:text-gray-900 mr-4">
+                        Internships
+                    </a>
+                    <a href="index.html#features" class="nav-link block mt-4 lg:inline-block lg:mt-0 text-gray-600 hover:text-gray-900 mr-4">
+                        Features
+                    </a>
+                    <a href="about.html" class="nav-link block mt-4 lg:inline-block lg:mt-0 text-gray-600 hover:text-gray-900 mr-4 active">
+                        About Us
+                    </a>
+                    <a href="index.html#contact" class="nav-link block mt-4 lg:inline-block lg:mt-0 text-gray-600 hover:text-gray-900">
+                        Contact
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- About Us Hero Section with Image -->
+        <section class="bg-indigo-600 text-white py-20">
+            <div class="container mx-auto px-6 text-center">
+                <h1 class="text-5xl md:text-6xl font-extrabold mb-4">Our Story, Your Future</h1>
+                <p class="text-xl md:text-2xl font-light max-w-3xl mx-auto">
+                    We're building the bridge between student ambition and career success. Discover who we are, what drives us, and how we can help you take the next step.
+                </p>
+            </div>
+        </section>
+
+        <!-- Main About Us Content -->
+        <section class="py-16">
+            <div class="container mx-auto px-6">
+                <div class="max-w-4xl mx-auto">
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
+                        <div>
+                            <h2 class="text-3xl font-bold text-gray-900 mb-4">About Skilix</h2>
+                            <p class="text-gray-700 leading-relaxed mb-4">
+                                Skilix was founded on a simple yet powerful idea: to make real-world experience accessible to every aspiring professional. We saw a gap between what students learn in the classroom and what employers need in the workplace. Our platform was created to fill that gap by providing a curated selection of high-quality, remote internships.
+                            </p>
+                            <p class="text-gray-700 leading-relaxed">
+                                Our team is a diverse group of industry experts and educators who are passionate about career development. We work tirelessly to partner with innovative companies and ensure that every internship on our platform offers genuine learning and growth opportunities.
+                            </p>
+                        </div>
+                        <div>
+                            <!-- Placeholder image for a professional visual -->
+                            <img src="https://placehold.co/600x400/e0e7ff/667eea?text=Skilix+Team" alt="Skilix team visual" class="rounded-lg shadow-xl">
+                        </div>
+                    </div>
+
+                    <!-- Mission and Vision Section with a distinct style -->
+                    <div class="bg-gray-100 p-8 rounded-lg shadow-inner">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+                            <div>
+                                <h3 class="text-2xl font-bold text-indigo-600 mb-3">Our Mission</h3>
+                                <p class="text-gray-700 leading-relaxed">
+                                    Our mission is to empower students with tangible skills and professional confidence through transformative virtual internships. We are committed to making career elevation an achievable goal for everyone.
+                                </p>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-indigo-600 mb-3">Our Vision</h3>
+                                <p class="text-gray-700 leading-relaxed">
+                                    To be the definitive global hub for online internships, connecting top talent with leading companies to shape the future of both education and industry.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action Section -->
+        <section class="bg-white py-12 md:py-16 text-center">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 text-gray-900">Ready to start your journey?</h2>
+                <p class="text-gray-600 text-lg mb-8">
+                    Explore our curated internships and find the perfect opportunity to launch your career.
+                </p>
+                <a href="index.html#internships" class="inline-block bg-indigo-600 text-white font-semibold py-3 px-8 rounded-full text-lg shadow-md hover:bg-indigo-700 transition-colors">
+                    Find an Internship
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer (reused from index.html) -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center justify-between">
+            <div class="text-center md:text-left mb-4 md:mb-0">
+                <p>&copy; 2024 Skilix. All Rights Reserved.</p>
+            </div>
+            <div class="flex space-x-4">
+                <a href="#" class="hover:text-indigo-400 transition-colors">
+                    <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                    </svg>
+                </a>
+                <a href="#" class="hover:text-indigo-400 transition-colors">
+                    <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.111 0-5.632 2.508-5.632 5.599 0 .444.05.875.143 1.284-4.68-2.29-8.846-4.945-11.63-8.825-.482.858-.758 1.85-.758 2.9-.001 1.94 1.042 3.655 2.613 4.673-.966-.029-1.871-.295-2.668-.739v.07c0 2.723 1.94 4.992 4.512 5.503-.471.127-.97.195-1.482.197-.361-.001-.715-.035-1.059-.101.716 2.247 2.795 3.882 5.263 3.923-1.921 1.503-4.341 2.404-6.979 2.401-.459 0-.91-.027-1.353-.079 2.484 1.583 5.438 2.51 8.608 2.511 10.329 0 15.962-8.497 15.962-15.891 0-.241-.005-.481-.013-.718.918-.651 1.705-1.464 2.333-2.394z"/>
+                    </svg>
+                </a>
+                <a href="#" class="hover:text-indigo-400 transition-colors">
+                    <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.467-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.046.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.6.809.576 4.75-1.59 8.199-6.082 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- JavaScript for Mobile Navigation -->
+    <script>
+        const navToggle = document.getElementById('nav-toggle');
+        const navContent = document.getElementById('nav-content');
+        const navLinks = navContent.querySelectorAll('a');
+    
+        navToggle.addEventListener('click', () => {
+            navContent.classList.toggle('hidden');
+        });
+    
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                if (navContent.classList.contains('hidden') === false) {
+                    navContent.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
